@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "hire-your-mck": {
+      "source": {
+        "source": "github",
+        "repo": "brianlee0113/hire-your-mck"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "hire-your-mck@hire-your-mck": true
+  }
+}
